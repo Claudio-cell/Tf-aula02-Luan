@@ -30,4 +30,4 @@ console.log("Symbol:", identificador);
 Recursos úteis
 Documentação oficial do Node.js
 Tipos primitivos em JavaScript (MDN)
-``` Salve este conteúdo em um arquivo chamado README.md na mesma pasta do seu atividade-aula02.js.
+```Salve este conteúdo em um arquivo chamado README.md na mesma pasta do seu atividade-aula02.js.
